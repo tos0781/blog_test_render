@@ -17,7 +17,7 @@ basedir = os.path.abspath(os.path.dirname(__file__))
 uri = os.environ.get("DATABASE_URL")
 if uri:
     if uri.startswith("postgres://"):
-        uri = uri.replace("postgres://", "postgressql://", 1)
+        uri = uri.replace("postgres://", "postgresql://", 1)
         app.config["SQLALCHEMY_DATABASE_URI"] = uri
 else:
     app.config["SQLALCHEMY_DATABASE_URI"] = "postgresql://postgres:im1046@localhost"
